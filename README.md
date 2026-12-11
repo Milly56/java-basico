@@ -4,14 +4,14 @@
 ![Maven](https://img.shields.io/static/v1?label=Build&message=Maven&color=C71A36&logo=apachemaven&logoColor=white)
 ![Bootcamp](https://img.shields.io/static/v1?label=Bootcamp&message=ElasTech&color=8A2BE2)
 ![Parceria](https://img.shields.io/static/v1?label=Parceria&message=Soulcode%20%2B%20PagBank&color=00A859)
-![Exercicios](https://img.shields.io/static/v1?label=Exercicios&message=35&color=informational)
+![Exercicios](https://img.shields.io/static/v1?label=Exercicios&message=42&color=informational)
 ![Status](https://img.shields.io/static/v1?label=Status&message=Em%20andamento&color=yellow)
 
 Repositório de exercícios em Java desenvolvido durante o bootcamp **ElasTech**, uma parceria entre a **Soulcode** e o **PagBank** voltada à formação de mulheres na área de tecnologia. Aqui eu pratico os fundamentos da linguagem: operações aritméticas, concatenação de textos, manipulação de strings e arrays, estruturas de repetição, operadores relacionais, orientação a objetos e leitura de dados com `Scanner`.
 
 ## O que você encontra aqui
 
-São 35 exercícios organizados em oito pacotes:
+São 42 exercícios organizados em nove pacotes:
 
 ### Aritmética (`aritmetico`) · 7 exercícios
 Soma, subtração, multiplicação, divisão e resto da divisão, usando variáveis de tipos numéricos como `int` e `double`.
@@ -36,6 +36,9 @@ Manipulação de textos com tamanho, conversão de maiúsculas e minúsculas, bu
 
 ### Arrays (`arrays`) · 4 exercícios
 Criação, leitura, exibição, soma e média de elementos em arrays.
+
+### Métodos (`metodos`) · 7 exercícios
+Criação e chamada de métodos, parâmetros, retornos e sobrecarga.
 
 ## Tecnologias utilizadas
 
@@ -107,6 +110,15 @@ src
             │   ├── Exercicio2
             │   ├── Exercicio3
             │   └── Exercicio4
+            ├── metodos
+            │   ├── Exercicio1
+            │   ├── Exercicio2
+            │   ├── Exercicio3
+            │   ├── Exercicio4
+            │   ├── Exercicio5
+            │   ├── Exercicio6
+            │   ├── Exercicio7
+            │   └── Utilidades
             └── Main
 ```
 
@@ -147,6 +159,7 @@ java org.example.operadores_relacionais.Exercicio1
 java org.example.scanner.Exercicio1
 java org.example.strings.Exercicio1
 java org.example.arrays.Exercicio1
+java org.example.metodos.Exercicio1
 ```
 
 Se preferir, abra o projeto na sua IDE e execute a classe direto pelo botão de run.
