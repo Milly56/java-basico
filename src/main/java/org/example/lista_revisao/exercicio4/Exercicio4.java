@@ -6,5 +6,8 @@ public class Exercicio4 {
         Pet gato = new Pet("Leticia","Persa",45.3);
 
 
+        System.out.println("O nome do meu cachorro:" + cachorro.nome + " ,raca do meu cachorro é:"+ cachorro.raca + " ,peso do meu cachorro é: "+ cachorro.peso);
+        System.out.println("O nome da minha gata é: "+ gato.nome + " ,raca da minha gata é: " + gato.raca + " ,peso da minha gata é: " + gato.peso);
+
     }
 }

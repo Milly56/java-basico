@@ -1,26 +1,24 @@
 package org.example.lista_revisao;
 
+import java.util.Locale;
 import java.util.Scanner;
 
 public class Exercicio1 {
-    static void main() {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        System.out.print("qual o lanche:");
+        System.out.print("Digite o nome do lanche: ");
         String nome = sc.nextLine();
 
-        System.out.print("valor do lanche:");
+        System.out.print("Digite o valor do lanche: ");
         double valor = sc.nextDouble();
 
-
-        if(valor > 30){
-
-            double descontoAplicar = valor * 0.95;
-
-            System.out.println("desconto aplicado, valor total:" + descontoAplicar);
+        double valorFinal = valor;
+        if (valor > 30) {
+            valorFinal -= 5;
         }
 
-
+        System.out.printf(Locale.US, "O lanche " + nome + " custa R$ %.2f%n", valorFinal);
+        sc.close();
     }
-
 }
