@@ -4,14 +4,14 @@
 ![Maven](https://img.shields.io/static/v1?label=Build&message=Maven&color=C71A36&logo=apachemaven&logoColor=white)
 ![Bootcamp](https://img.shields.io/static/v1?label=Bootcamp&message=ElasTech&color=8A2BE2)
 ![Parceria](https://img.shields.io/static/v1?label=Parceria&message=Soulcode%20%2B%20PagBank&color=00A859)
-![Exercicios](https://img.shields.io/static/v1?label=Exercicios&message=42&color=informational)
+![Exercicios](https://img.shields.io/static/v1?label=Exercicios&message=48&color=informational)
 ![Status](https://img.shields.io/static/v1?label=Status&message=Em%20andamento&color=yellow)
 
-Repositório de exercícios em Java desenvolvido durante o bootcamp **ElasTech**, uma parceria entre a **Soulcode** e o **PagBank** voltada à formação de mulheres na área de tecnologia. Aqui eu pratico os fundamentos da linguagem: operações aritméticas, concatenação de textos, manipulação de strings e arrays, estruturas de repetição, operadores relacionais, orientação a objetos e leitura de dados com `Scanner`.
+Repositório de exercícios em Java desenvolvido durante o bootcamp **ElasTech**, uma parceria entre a **Soulcode** e o **PagBank** voltada à formação de mulheres na área de tecnologia. Aqui eu pratico os fundamentos da linguagem: operações aritméticas, concatenação de textos, manipulação de strings e arrays, estruturas de repetição, operadores relacionais, orientação a objetos, leitura de dados com `Scanner` e tratamento de exceções.
 
 ## O que você encontra aqui
 
-São 42 exercícios organizados em nove pacotes:
+São 48 exercícios organizados em dez pacotes:
 
 ### Aritmética (`aritmetico`) · 7 exercícios
 Soma, subtração, multiplicação, divisão e resto da divisão, usando variáveis de tipos numéricos como `int` e `double`.
@@ -39,6 +39,9 @@ Criação, leitura, exibição, soma e média de elementos em arrays.
 
 ### Métodos (`metodos`) · 7 exercícios
 Criação e chamada de métodos, parâmetros, retornos e sobrecarga.
+
+### Exceções (`excecoes`) · 6 exercícios
+Tratamento de erros comuns de divisão, arrays, entrada e valores nulos.
 
 ## Tecnologias utilizadas
 
@@ -119,6 +122,13 @@ src
             │   ├── Exercicio6
             │   ├── Exercicio7
             │   └── Utilidades
+            ├── excecoes
+            │   ├── Excecao1
+            │   ├── Excecao2
+            │   ├── Excecao3
+            │   ├── Excecao4
+            │   ├── Excecao5
+            │   └── Excecao6
             └── Main
 ```
 
@@ -160,6 +170,7 @@ java org.example.scanner.Exercicio1
 java org.example.strings.Exercicio1
 java org.example.arrays.Exercicio1
 java org.example.metodos.Exercicio1
+java org.example.excecoes.Excecao1
 ```
 
 Se preferir, abra o projeto na sua IDE e execute a classe direto pelo botão de run.
