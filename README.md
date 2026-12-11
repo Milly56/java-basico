@@ -4,14 +4,14 @@
 ![Maven](https://img.shields.io/static/v1?label=Build&message=Maven&color=C71A36&logo=apachemaven&logoColor=white)
 ![Bootcamp](https://img.shields.io/static/v1?label=Bootcamp&message=ElasTech&color=8A2BE2)
 ![Parceria](https://img.shields.io/static/v1?label=Parceria&message=Soulcode%20%2B%20PagBank&color=00A859)
-![Exercicios](https://img.shields.io/static/v1?label=Exercicios&message=16&color=informational)
+![Exercicios](https://img.shields.io/static/v1?label=Exercicios&message=26&color=informational)
 ![Status](https://img.shields.io/static/v1?label=Status&message=Em%20andamento&color=yellow)
 
-Repositório de exercícios em Java desenvolvido durante o bootcamp **ElasTech**, uma parceria entre a **Soulcode** e o **PagBank** voltada à formação de mulheres na área de tecnologia. Aqui eu pratico os fundamentos da linguagem: operações aritméticas, concatenação de textos, estruturas de repetição e operadores relacionais.
+Repositório de exercícios em Java desenvolvido durante o bootcamp **ElasTech**, uma parceria entre a **Soulcode** e o **PagBank** voltada à formação de mulheres na área de tecnologia. Aqui eu pratico os fundamentos da linguagem: operações aritméticas, concatenação de textos, estruturas de repetição, operadores relacionais, orientação a objetos e leitura de dados com `Scanner`.
 
 ## O que você encontra aqui
 
-São 16 exercícios organizados em quatro pacotes, um para cada tema:
+São 26 exercícios organizados em seis pacotes:
 
 ### Aritmética (`aritmetico`) · 7 exercícios
 Soma, subtração, multiplicação, divisão e resto da divisão, usando variáveis de tipos numéricos como `int` e `double`.
@@ -19,11 +19,17 @@ Soma, subtração, multiplicação, divisão e resto da divisão, usando variáv
 ### Concatenação (`concatenacao`) · 3 exercícios
 Junção de textos e valores com o operador `+`, montando mensagens e saídas formatadas no console.
 
-### Estruturas de repetição (`estruturas_repeticoes`) · 5 exercícios
+### Estruturas de repetição (`estruturas_repeticoes`) · 4 exercícios
 Uso de `for`, `while` e `do while`, além de condicionais com `if`, `else if` e `else`.
 
 ### Operadores relacionais (`operadores_relacionais`) · 1 exercício
 Comparações com `==`, `!=`, `>`, `<`, `>=` e `<=`, que resultam em valores booleanos.
+
+### Lista de revisão (`lista_revisao`) · 7 exercícios
+Revisão de condicionais, laços, entrada de dados, classes e objetos.
+
+### Scanner (`scanner`) · 4 exercícios
+Leitura de dados digitados, cálculos, decisão por nota e tabuada.
 
 ## Tecnologias utilizadas
 
@@ -62,9 +68,28 @@ src
             │   ├── Exercicio2
             │   ├── Exercicio3
             │   ├── Exercicio4
-            │   └── Exercicio5
             ├── operadores_relacionais
             │   └── Exercicio1
+            ├── lista_revisao
+            │   ├── Exercicio1
+            │   ├── Exercicio2
+            │   ├── Exercicio3
+            │   ├── exercicio4
+            │   │   ├── Exercicio4
+            │   │   └── Pet
+            │   ├── exercicio5
+            │   │   ├── Exercicio5
+            │   │   └── Produto
+            │   ├── exercicio6
+            │   │   └── Exercicio6
+            │   └── exercicio7
+            │       ├── Aluna
+            │       └── Exercicio7
+            ├── scanner
+            │   ├── Exercicio1
+            │   ├── Exercicio2
+            │   ├── Exercicio3
+            │   └── Exercicio4
             └── Main
 ```
 
@@ -102,6 +127,7 @@ java org.example.aritmetico.Exercicio1
 java org.example.concatenacao.Exercicio2
 java org.example.estruturas_repeticoes.Exercicio3
 java org.example.operadores_relacionais.Exercicio1
+java org.example.scanner.Exercicio1
 ```
 
 Se preferir, abra o projeto na sua IDE e execute a classe direto pelo botão de run.
