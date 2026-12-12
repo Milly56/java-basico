@@ -1,14 +1,87 @@
+
 package org.example.modulo_1;
+
+import java.util.Scanner;
 
 public class Loops {
     public static void main(String[] args) {
-        // 1 - Mostre os números de 1 a 20, um por linha.
-        // 2 - Conte de 10 a 1 e depois mostre "Fim!".
-        // 3 - Mostre a tabuada de um número de 1 a 10.
-        // 4 - Mostre os números pares de 1 a 30.
-        // 5 - Some os números de 1 a 100 usando for.
-        // 6 - Refaça o exercício 1 usando while.
-        // 7 - Com energia = 3, use do while para mostrar "Jogando..." e diminuir energia até 0.
-        // MINI - Peça uma altura e desenhe um triângulo de asteriscos com loops aninhados.
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("EXERCÍCIO 1");
+
+        for (int i = 1; i <= 20; i++) {
+            System.out.println(i);
+        }
+
+        System.out.println("\nEXERCÍCIO 2");
+
+        for (int i = 10; i >= 1; i--) {
+            System.out.println(i);
+        }
+
+        System.out.println("Fim!");
+
+        System.out.println("\nEXERCÍCIO 3");
+
+        int numero = 5;
+
+        for (int i = 1; i <= 10; i++) {
+            System.out.println(numero + " x " + i + " = " + (numero * i));
+        }
+
+        System.out.println("\nEXERCÍCIO 4");
+
+        for (int i = 1; i <= 30; i++) {
+            if (i % 2 == 0) {
+                System.out.println(i);
+            }
+        }
+
+        System.out.println("\nEXERCÍCIO 5");
+
+        int soma = 0;
+
+        for (int i = 1; i <= 100; i++) {
+            soma += i;
+        }
+
+        System.out.println("Soma: " + soma);
+
+        System.out.println("\nEXERCÍCIO 6");
+
+        int contador = 1;
+
+        while (contador <= 20) {
+            System.out.println(contador);
+            contador++;
+        }
+
+        System.out.println("\nEXERCÍCIO 7");
+
+        int energia = 3;
+
+        do {
+            System.out.println("Jogando...");
+            energia--;
+        } while (energia > 0);
+
+        System.out.println("Energia acabou!");
+
+        System.out.println("\nMINI - TRIÂNGULO");
+
+        System.out.print("Digite a altura do triângulo: ");
+        int altura = sc.nextInt();
+
+        for (int linha = 1; linha <= altura; linha++) {
+
+            for (int coluna = 1; coluna <= linha; coluna++) {
+                System.out.print("* ");
+            }
+
+            System.out.println();
+        }
+
+        sc.close();
     }
 }
